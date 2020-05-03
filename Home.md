@@ -15,9 +15,9 @@ https://github.com/ultralytics/yolov3
 ### results by yolo v4
 Let's look  the excellent performance about yolo v4!!
 
-![Alt text](https://github.com/AllanYiin/YoloV4/blob/master/images/jam_infered.jpg)
-![Alt text](https://github.com/AllanYiin/YoloV4/blob/master/images/pokemon_infered.jpg)
-![Alt text](https://github.com/AllanYiin/YoloV4/blob/master/images/motors_infered.jpg)
+![Alt text](https://github.com/AllanYiin/YoloV4/blob/master/images/jam_pt_infered.jpg)
+![Alt text](https://github.com/AllanYiin/YoloV4/blob/master/images/pokemon_pt_infered.jpg)
+![Alt text](https://github.com/AllanYiin/YoloV4/blob/master/images/motors_pt_infered.jpg)
 
 
 this project is under my another project "trident", a higher order api both in pytorch and tensorflow, and I'll open-source soon.
